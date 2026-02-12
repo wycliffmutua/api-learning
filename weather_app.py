@@ -1,3 +1,5 @@
+# Weather App - My first Python API project
+# Fetches current weather using OpenMeteo API
 import requests
 
 city = input("Enter a city name: ")
